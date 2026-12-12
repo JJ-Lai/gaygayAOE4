@@ -1,12 +1,12 @@
 {
   "profileId": 10861747,
-  "extractedAt": "2026-12-06T10:00:22.640Z",
+  "extractedAt": "2026-12-12T10:07:58.624Z",
   "gameDir": "C:\\Users\\e1252\\OneDrive\\文件\\My Games\\Age of Empires IV",
   "counts": {
-    "total": 272,
+    "total": 274,
     "skirmish": 110,
     "custom": 135,
-    "localOnly": 17,
+    "localOnly": 19,
     "matchhistory": 10
   },
   "matches": [
@@ -8169,6 +8169,60 @@
           "name": "jerryjoshku",
           "civ": "english",
           "profileId": 10857013,
+          "result": "win"
+        }
+      ]
+    },
+    {
+      "id": "M264916999",
+      "gameId": 264916999,
+      "source": "network-local-only",
+      "mode": "custom",
+      "startedAtLocal": "2026/12/12 下午 02:34",
+      "startedAt": "2026-12-12T06:34:40.000Z",
+      "cachedAt": "2026-12-12T07:26:37.000Z",
+      "map": "lipany",
+      "durationSec": 3117,
+      "civ": "hre",
+      "result": "win",
+      "players": [
+        {
+          "name": "jerryjoshku",
+          "civ": "sultanate",
+          "profileId": 10857013,
+          "result": "win"
+        },
+        {
+          "name": "\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+          "civ": "hre",
+          "profileId": 10861747,
+          "result": "win"
+        }
+      ]
+    },
+    {
+      "id": "M264923601",
+      "gameId": 264923601,
+      "source": "network-local-only",
+      "mode": "custom",
+      "startedAtLocal": "2026/12/12 下午 03:30",
+      "startedAt": "2026-12-12T07:30:07.000Z",
+      "cachedAt": "2026-12-12T08:26:03.000Z",
+      "map": null,
+      "durationSec": 3356,
+      "civ": "mongol_ha_gol",
+      "result": "win",
+      "players": [
+        {
+          "name": "jerryjoshku",
+          "civ": "ottoman",
+          "profileId": 10857013,
+          "result": "win"
+        },
+        {
+          "name": "李侑玲",
+          "civ": "mongol_ha_gol",
+          "profileId": 10861747,
           "result": "win"
         }
       ]
